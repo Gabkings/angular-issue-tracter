@@ -11,7 +11,6 @@ export class ConfirmDialogComponent {
 
   @Output() confirm = new EventEmitter<boolean>();
 
-
   agree() {
     this.confirm.emit(true);
     this.issueNo = null;

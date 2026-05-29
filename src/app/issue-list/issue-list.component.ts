@@ -15,8 +15,6 @@ export class IssueListComponent  implements OnInit {
 
   selectedIssue : Issue | null = null;
 
-
-
   constructor(private issuesService: IssuesService) { }
   ngOnInit(): void {
     this.getIssues();

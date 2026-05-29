@@ -18,7 +18,6 @@ interface IssueForm {
 })
 export class IssueReportComponent implements OnInit {
 
-
   @Output() formClose = new EventEmitter<void>();
 
   suggestions : Issue[] = [];
@@ -50,8 +49,5 @@ export class IssueReportComponent implements OnInit {
     this.issuesService.addIssue(this.issueForm.getRawValue() as Issue);
     this.formClose.emit();
   }
-
-
-
 
 }
